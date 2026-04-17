@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>EmployeeInfoManager</class>
+ <widget class="QMainWindow" name="EmployeeInfoManager">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>480</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QPushButton" name="pushButtonBacklogin">
+    <property name="geometry">
+     <rect>
+      <x>710</x>
+      <y>450</y>
+      <width>80</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>返回</string>
+    </property>
+   </widget>
+   <widget class="QStackedWidget" name="stackedWidget">
+    <property name="geometry">
+     <rect>
+      <x>-10</x>
+      <y>30</y>
+      <width>811</width>
+      <height>421</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="currentIndex">
+     <number>1</number>
+    </property>
+    <widget class="QWidget" name="page_leave">
+     <widget class="QPushButton" name="pushButton_add_leave_application_tab_row">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>180</y>
+        <width>71</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>添加行</string>
+      </property>
+     </widget>
+     <widget class="QTableWidget" name="tableWidget_leave_application">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>0</y>
+        <width>801</width>
+        <height>181</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_del_leave_application_tab_row">
+      <property name="geometry">
+       <rect>
+        <x>80</x>
+        <y>180</y>
+        <width>71</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>删除行</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_submit_leave_application">
+      <property name="geometry">
+       <rect>
+        <x>690</x>
+        <y>180</y>
+        <width>121</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>提交请假单</string>
+      </property>
+     </widget>
+     <widget class="QTableView" name="tableView_leave_history_record">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>210</y>
+        <width>801</width>
+        <height>141</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_leave_quota_quary">
+      <property name="geometry">
+       <rect>
+        <x>720</x>
+        <y>380</y>
+        <width>91</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>额度查询</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_leave_hsitory_query">
+      <property name="geometry">
+       <rect>
+        <x>720</x>
+        <y>350</y>
+        <width>91</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>请假记录</string>
+      </property>
+     </widget>
+     <widget class="QTableView" name="tableView_quota_quary_result">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>350</y>
+        <width>711</width>
+        <height>61</height>
+       </rect>
+      </property>
+     </widget>
+     <zorder>pushButton_del_leave_application_tab_row</zorder>
+     <zorder>pushButton_add_leave_application_tab_row</zorder>
+     <zorder>tableWidget_leave_application</zorder>
+     <zorder>pushButton_submit_leave_application</zorder>
+     <zorder>tableView_leave_history_record</zorder>
+     <zorder>pushButton_leave_quota_quary</zorder>
+     <zorder>pushButton_leave_hsitory_query</zorder>
+     <zorder>tableView_quota_quary_result</zorder>
+    </widget>
+    <widget class="QWidget" name="page_self_info_mt">
+     <widget class="QPushButton" name="pushButton_save_self_info_modify">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>180</y>
+        <width>119</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>保存修改</string>
+      </property>
+     </widget>
+     <widget class="QTableWidget" name="tableWidget_self_info_modify">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>311</width>
+        <height>171</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QVideoWidget" name="widget_camera_stream" native="true">
+      <property name="geometry">
+       <rect>
+        <x>360</x>
+        <y>10</y>
+        <width>311</width>
+        <height>211</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: rgb(85, 170, 127);</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_capture">
+      <property name="geometry">
+       <rect>
+        <x>690</x>
+        <y>10</y>
+        <width>81</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>拍照</string>
+      </property>
+     </widget>
+     <widget class="QGraphicsView" name="graphicsView_modify_figure">
+      <property name="geometry">
+       <rect>
+        <x>360</x>
+        <y>240</y>
+        <width>211</width>
+        <height>131</height>
+       </rect>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page_3">
+     <widget class="QPushButton" name="pushButton_add_clock_in_out_row">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>110</y>
+        <width>91</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>添加行</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_save_clock_in_out_table">
+      <property name="geometry">
+       <rect>
+        <x>450</x>
+        <y>110</y>
+        <width>141</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>保存打卡规则</string>
+      </property>
+     </widget>
+     <widget class="QTableWidget" name="tableWidget_clock_in_out_table">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>40</y>
+        <width>581</width>
+        <height>71</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QLabel" name="imgLabel">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>201</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>添加打卡规则</string>
+      </property>
+     </widget>
+     <widget class="QTableWidget" name="tableWidget_vacation_rules">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>200</y>
+        <width>321</width>
+        <height>71</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>170</y>
+        <width>141</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>设置假期规则</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_save_vacation_rules">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>270</y>
+        <width>131</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>保存假期规则</string>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QPushButton" name="pushButton_self_info_mt_page">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>0</y>
+      <width>131</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>个人信息维护</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_leave_page">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>101</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>请假</string>
+    </property>
+   </widget>
+  </widget>
+  <action name="actiongeren">
+   <property name="text">
+    <string>geren</string>
+   </property>
+  </action>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>QVideoWidget</class>
+   <extends>QWidget</extends>
+   <header>QVideoWidget</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

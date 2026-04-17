@@ -1,0 +1,36 @@
+// {
+//     "configurations": [
+//         {
+//             "name": "Win32",
+//             "includePath": [
+//                 "${workspaceFolder}/**",
+//                 "D:\\ProgramFiles\\msys64\\ucrt64\\lib/**",
+//                 "D:\\ProgramFiles\\msys64\\ucrt64\\include/**",
+//                 "D:\\ProgramFiles\\msys64\\usr\\include/**",
+//                 "D:\\ProgramFiles\\msys64\\usr\\lib/**"
+//             ],
+//             "defines": [
+//                 "_DEBUG",
+//                 "UNICODE",
+//                 "_UNICODE"
+//             ],
+//             "windowsSdkVersion": "10.0.22621.0",
+//             "cStandard": "c11",
+//             "cppStandard": "c++11",
+//             "intelliSenseMode": "gcc-x64",
+//             "compilerPath": "D:\\ProgramFiles\\msys64\\ucrt64\\bin\\g++.exe"
+//         },
+//         {
+//             "name": "ubuntu",
+//             "includePath": [
+//                 "${workspaceFolder}/**"
+//             ],
+//             "defines": [],
+//             "compilerPath": "/usr/bin/gcc",
+//             "cStandard": "c11",
+//             "cppStandard": "c++14",
+//             "intelliSenseMode": "linux-gcc-x64"
+//         }
+//     ],
+//     "version": 4
+// }
