@@ -1,0 +1,24 @@
+{//项目级配置
+  //1 在Qt Creator中打开项目，编译一遍（不然一些ui生成的中间代码会找不到），然后使用 构建>Generate Compilation Database for “xxxx”
+  //2 在项目根目录下创建.vscode文件夹，添加settings.json文件，内容如下：
+  // "clangd.arguments": [
+  //   "--compile-commands-dir=${workspaceFolder}\\build-window1-Desktop_Qt_5_14_2_MinGW_32_bit-Debug\\", // 指定编译数据库目录compile_commands.json
+  //   "--query-driver=D:\\ProgramFiles\\Qt5\\Tools\\mingw730_32\\bin\\g++.exe", // 查询 GCC 的头文件路径
+  // ],
+  //3 在项目根目录下创建.clangd文件，内容如下：
+  // CompileFlags:
+	// Remove: [-fno-keep-inline-dllexport]
+  // 4 在.pro文件中添加以下内容，生成编译数据库
+  //QMAKE_EXPORT_COMPILE_COMMANDS = 1 
+  //5运行/调试:
+  // 终端-运行任务-选择任务，我们配置的task都在里面了，选择run-debug/run-release就行
+
+    "trae.tab.enableRename": false,
+    "trae.tab.enableAutoImport": false,
+    "clangd.arguments": [
+        "--compile-commands-dir=${workspaceFolder}\\build-server1-Desktop_Qt_5_14_2_MinGW_64_bit-Debug\\", // 指定编译数据库目录compile_commands.json
+        "--query-driver=D:\\ProgramFiles\\Qt5\\Tools\\mingw730_64\\bin\\g++.exe", // 查询 GCC 的头文件路径
+    ],
+    "C_Cpp.clang_format_style": "Microsoft",
+    "C_Cpp.clang_format_fallbackStyle": "Microsoft",
+}

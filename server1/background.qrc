@@ -1,0 +1,19 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>resources/e1.jpg</file>
+        <file>resources/e2.jpg</file>
+        <file>resources/e3.jpg</file>
+        <file>resources/e4.jpg</file>
+        <file>resources/e5.jpg</file>
+        <file>resources/e6.jpg</file>
+        <file>resources/e7.jpg</file>
+        <file>resources/item1.jpg</file>
+        <file>resources/item2.jpg</file>
+        <file>resources/item3.jpg</file>
+        <file>resources/login_bg1.jpg</file>
+        <file>resources/login_bg2.jpg</file>
+        <file>resources/c_eye.png</file>
+        <file>resources/o_eye.png</file>
+        <file>resources/bg3.png</file>
+    </qresource>
+</RCC>

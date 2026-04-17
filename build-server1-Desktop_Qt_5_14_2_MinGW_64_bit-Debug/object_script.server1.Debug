@@ -1,0 +1,12 @@
+debug/attendance_terminal.o
+debug/login_window.o
+debug/logup_dialog.o
+debug/main.o
+debug/tcp_communication_window.o
+debug/employee_info_manager.o
+debug/qrc_background.o
+debug/moc_attendance_terminal.o
+debug/moc_login_window.o
+debug/moc_logup_dialog.o
+debug/moc_tcp_communication_window.o
+debug/moc_employee_info_manager.o

@@ -1,0 +1,12 @@
+release/attendance_terminal.o
+release/login_window.o
+release/logup_dialog.o
+release/main.o
+release/tcp_communication_window.o
+release/employee_info_manager.o
+release/qrc_background.o
+release/moc_attendance_terminal.o
+release/moc_login_window.o
+release/moc_logup_dialog.o
+release/moc_tcp_communication_window.o
+release/moc_employee_info_manager.o

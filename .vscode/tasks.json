@@ -1,0 +1,135 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "mkdir",
+            "type": "shell",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "command": "mkdir",
+            "args": [
+                "-Force",
+                "build"
+            ],
+            "problemMatcher": []
+        },
+        {
+            "label": "qmake-debug",
+            "type": "shell",
+            "options": {
+                "cwd": "${workspaceFolder}/build"
+            },
+            "command": "D:\\ProgramFiles\\Qt5\\5.14.2\\mingw73_64\\bin\\qmake.exe",
+            "args": [
+                "../${workspaceFolderBasename}/${workspaceFolderBasename}.pro",
+                "-spec",
+                "win32-g++",
+                "\"CONFIG+=debug\"",
+                "\"CONFIG+=console\"",
+
+            ],
+            "dependsOn": [
+                "mkdir"
+            ],
+            "problemMatcher": []
+        },
+        {
+            "label": "make-debug",
+            "type": "shell",
+            "options": {
+                "cwd": "${workspaceFolder}/build",
+                "env": {
+                    "PATH": "D:\\ProgramFiles\\Qt5\\Tools\\mingw730_64\\bin;D:\\ProgramFiles\\Qt5\\5.14.2\\mingw73_64\\bin;${env:PATH}"
+                }
+            },
+            "command": "D:\\ProgramFiles\\Qt5\\Tools\\mingw730_64\\bin\\mingw32-make.exe",
+            "args": [
+                "-f",
+                "Makefile.Debug",
+                "-j32"
+            ],
+            "dependsOn": [
+                "qmake-debug"
+            ],
+            "problemMatcher": []
+        },
+        {
+            "label": "run-debug",
+            "type": "process",
+            "options": {
+                "cwd": "${workspaceFolder}/build/debug"
+            },
+            "command": "${workspaceFolderBasename}.exe",
+            "dependsOn": [
+                "make-debug"
+            ],
+            "problemMatcher": []
+        },
+        {
+            "label": "qmake-release",
+            "type": "shell",
+            "options": {
+                "cwd": "${workspaceFolder}/build"
+            },
+            "command": "D:\\ProgramFiles\\Qt5\\5.14.2\\mingw73_64\\bin\\qmake.exe",
+            "args": [
+                "../${workspaceFolderBasename}/${workspaceFolderBasename}.pro",
+                "-spec",
+                "win32-g++",
+                "\"CONFIG+=qtquickcompiler\""
+            ],
+            "dependsOn": [],
+            "problemMatcher": []
+        },
+        {
+            "label": "make-release",
+            "type": "shell",
+            "options": {
+                "cwd": "${workspaceFolder}/build",
+                "env": {
+                    "PATH": "D:\\ProgramFiles\\Qt5\\Tools\\mingw730_64\\bin;D:\\ProgramFiles\\Qt5\\5.14.2\\mingw73_64\\bin;${env:PATH}"
+                }
+            },
+            "command": "D:\\ProgramFiles\\Qt5\\Tools\\mingw730_64\\bin\\mingw32-make.exe",
+            "args": [
+                "-f",
+                "Makefile.Release",
+                "-j32"
+            ],
+            "dependsOn": [
+                "qmake-release"
+            ],
+            "problemMatcher": []
+        },
+        {
+            "label": "run-release",
+            "type": "process",
+            "options": {
+                "cwd": "${workspaceFolder}/build/release"
+            },
+            "command": "${workspaceFolderBasename}.exe",
+            "dependsOn": [
+                "make-release"
+            ],
+            "problemMatcher": []
+        },
+        {
+            "label": "clean",
+            "type": "shell",
+            "options": {
+                "cwd": "${workspaceFolder}/build",
+                "env": {
+                    "PATH": "D:\\ProgramFiles\\Qt5\\Tools\\mingw730_64\\bin;D:\\ProgramFiles\\Qt5\\5.14.2\\mingw73_64\\bin;${env:PATH}"
+                }
+            },
+            "command": "D:\\ProgramFiles\\Qt5\\Tools\\mingw730_64\\bin\\mingw32-make.exe",
+            "args": [
+                "clean"
+            ],
+            "problemMatcher": []
+        }
+    ]
+}
