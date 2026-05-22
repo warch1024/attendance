@@ -1,0 +1,73 @@
+# Qt generated files
+build/
+build-*/
+*.pro.user
+*.user
+
+# Compiled object files
+*.o
+*.obj
+*.so
+*.dll
+*.lib
+*.exp
+
+# Executables
+*.exe
+*.out
+
+# Qt MOC files
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# Makefiles
+Makefile
+Makefile.Debug
+Makefile.Release
+.qmake.stash
+
+# Debug symbols
+*.pdb
+*.dSYM/
+
+# Database files
+*.db
+*.sqlite
+
+# VS Code settings
+.vscode/
+
+# Qt Creator settings
+*.creator
+*.creator.user
+*.qbs
+*.qbs.user
+*.qbs.cache
+
+# Resource files (generated)
+*.rcc
+
+# Mac specific
+.DS_Store
+*.xcodeproj/
+
+# Windows specific
+Thumbs.db
+*.bak
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Face images (keep only sample)
+server1/resources/face/*.jpg
+!server1/resources/face/README.md
+
+# Environment specific paths
+E:/
+e:/
