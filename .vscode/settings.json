@@ -12,7 +12,7 @@
   //QMAKE_EXPORT_COMPILE_COMMANDS = 1 
   //5运行/调试:
   // 终端-运行任务-选择任务，我们配置的task都在里面了，选择run-debug/run-release就行
-
+    "C_Cpp.intelliSenseEngine": "disabled",
     "trae.tab.enableRename": false,
     "trae.tab.enableAutoImport": false,
     "clangd.arguments": [
