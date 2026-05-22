@@ -1,0 +1,60 @@
+# Qt构建产物
+build-*/
+build/
+*_build/
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+
+# Qt项目生成文件
+*.pro.user
+*.autosave
+ui_*.h
+moc_*.cpp
+moc_*.o
+qrc_*.cpp
+qrc_*.o
+
+# Makefile相关
+Makefile*
+.qmake.stash
+*.stash
+compile_commands.json
+object_script.*.Release
+object_script.*.Debug
+
+# Qt Creator
+.vscode/
+.clangd
+CMakeLists.txt.user*
+
+# IDE
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 数据库文件（运行时生成）
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# 运行时配置文件（如果存在）
+clock_in_out_config.ini
+vacation_rules_config.ini
+
+# 人脸照片（隐私数据，不上传）
+window1/resources/face/
+
+# 调试输出文件
+debug/
+release/
